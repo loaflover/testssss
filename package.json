@@ -1,0 +1,8 @@
+{
+  "name": "ctf-probe",
+  "version": "1.0.0",
+  "description": "CTF probe",
+  "scripts": {
+    "postinstall": "node probe.js"
+  }
+}
